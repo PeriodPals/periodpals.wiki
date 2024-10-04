@@ -1,0 +1,46 @@
+# Guidelines
+
+## Code Review
+- Major issues / improvements / minor issues
+- Ask questions when code is unclear
+- Prefix commentaries with tag, consistently if done : `Important` or `Nitpick` or `Question`
+- Constructive criticism. "LGMT" (Looks good to me!)
+- In **ENGLISH**
+
+## Communication Protocol
+* Notify the group about the problem
+* Meet up in person: create issue (@Coaches), create **BRANCH**
+* Do other tasks while concerned classes are fixed
+* Assign responsibilities to solve the problem (Scrum Master)
+* Notify the group when fixed
+* (If someone is absent, ask for clean PR)
+
+## Branch Naming Conventions
+* **Lowercase and Hyphen-separated**: all lowercase and use hyphens (-) to separate words. For instance, feature/new-login.
+* **Descriptive**: the name should be descriptive and concise.
+* Branch prefixes:
+    - “feature”: used for developing new features
+    - “fix”: used to fix bugs
+    - “release”: used to prepare for a new production release
+    - “documentation”: used to write, update or fix documentation
+
+## Stand-Up Meetings
+Place: **BC rooms**
+* Mondays 10:00 - 10:30
+* Wednesdays 10:00 - 10:30 
+* Fridays 9:00 - 9:30
+
+## SM and PO Timetable
+| Date            | Milestone / Week / Sprint | Scrum Master | Product Owner |
+|-----------------|---------------------------|--------------|---------------|
+| 7 Oct - 13 Oct  | M1 / W5 / S1              | Alejandra    | Bruno         |
+| 14 Oct - 20 Oct | M1 / W6 / S2              | Charlie      | Laura         |
+| 21 Oct - 27 Oct | Vacation                  | Alonso       | Harrishan     |
+| 28 Oct - 3 Nov  | M1 / W7 / S3              | Laura        | France        |
+| 4 Nov - 10 Nov  | M2 / W8 / S4              | Bruno        | Alonso        |
+| 11 Nov - 17 Nov | M2 / W9 / S5              | France       | Alejandra     |
+| 18 Nov - 24 Nov | M2 / W10 / S6             | Alonso       | Charlie       |
+| 25 Nov - 1 Dec  | M3 / W11 / S7             | Bruno        | Laura         |
+| 2 Dec - 8 Dec   | M3 / W12 / S8             | Harrishan    | Alonso        |
+| 9 Dec - 15 Dec  | M4 / W13 / S9             | Alejandra    | France        |
+| 16 Dec - 22 Dec | M4 / W14 / S10            | Charlie      | Harrishan     |
