@@ -27,9 +27,9 @@ Descriptive: the name should be descriptive and concise.
 
 ## Stand-Up Meetings
 Place: **BC rooms**
-* Mondays 10:00 - 10:30
-* Wednesdays 10:00 - 10:30 
-* Fridays 9:00 - 9:30
+* Mondays 10:15 - 10:30
+* Wednesdays 10:15 - 10:30 
+* Fridays 9:15 - 10:00
 
 ## SM and PO Timetable
 | Date            | Milestone / Week / Sprint | Scrum Master | Product Owner |
