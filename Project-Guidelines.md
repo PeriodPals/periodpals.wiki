@@ -23,7 +23,7 @@ Descriptive: the name should be descriptive and concise.
 * “feat”: used for developing new features
 * “fix”: used to fix bugs
 * “release”: used to prepare for a new production release
-* “doc”: used to write, update or fix documentation
+* “docs”: used to write, update or fix documentation
 
 ## Stand-Up Meetings
 Place: **BC rooms**
