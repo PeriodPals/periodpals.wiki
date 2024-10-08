@@ -30,7 +30,7 @@ Place: **BC rooms**
 * Mondays 10:15 - 10:30
 * Wednesdays 10:15 - 10:30 
 * Fridays 9:15 - 10:00  
-Link for Stand-Up meetings minutes [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?usp=sharing)
+Link for Stand-Up meetings minutes [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?usp=sharing)  
 Link for Team Retrospective [here](https://docs.google.com/spreadsheets/d/1szdKf93JoV6y9aaq7qLUYfcqH4AR1bJ-9bVVUFvrmBE/edit?usp=drive_link)
 
 ## SM and PO Timetable
