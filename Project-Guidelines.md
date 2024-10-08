@@ -29,7 +29,8 @@ Descriptive: the name should be descriptive and concise.
 Place: **BC rooms**
 * Mondays 10:15 - 10:30
 * Wednesdays 10:15 - 10:30 
-* Fridays 9:15 - 10:00
+* Fridays 9:15 - 10:00  
+Link for minutes [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?usp=sharing)
 
 ## SM and PO Timetable
 | Date            | Milestone / Week / Sprint | Scrum Master | Product Owner |
