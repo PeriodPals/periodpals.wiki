@@ -16,14 +16,19 @@
 * (If someone is absent, ask for clean PR)
 
 ## Branches Naming Conventions
-### Basic
-Lowercase and Hyphen-separated: all lowercase and use hyphens (-) to separate words. For instance, feature/new-login.  
-Descriptive: the name should be descriptive and concise.
-### Branch prefixes
+### Format
+`<type>/<epic>/<description>`  
+All **lowercase**, use **slashes** (/) to indicate folders and **hyphens** (-) to separate words. For instance, `feat/authentication/view-model`  
+### Types
 * “feat”: used for developing new features
 * “fix”: used to fix bugs
 * “release”: used to prepare for a new production release
 * “docs”: used to write, update or fix documentation
+* more if needed, following the [Conventional Commits](https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index) type naming convention if applicable (for consistency and ease of use)
+### Epics
+Use epics as defined in the scrum board.
+### Description
+The name should be descriptive and concise.
 
 ## Stand-Up Meetings
 Place: **BC rooms**
