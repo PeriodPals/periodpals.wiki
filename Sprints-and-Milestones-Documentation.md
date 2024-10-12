@@ -1,6 +1,42 @@
 # Sprints
+
+## General
 Friday to next Friday.
-## Stand-up Meetings
+
+### Stand-up Meetings
 * Mondays and Wednesdays 10:15 - 10:30, location BC
 * Fridays 9:00 - 9:45, location Epicure
-This page is still in development...
+
+### Links
+* SwEnt Project [README](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?gid=1885834779#gid=1885834779)  
+* ScrumBoard [here](https://github.com/orgs/PeriodPals/projects/4)  
+* Stand-up Meetings file [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?gid=1885834779#gid=1885834779)  
+* Our Google Drive [here](https://drive.google.com/drive/u/1/folders/0ANaBba2XHSjEUk9PVA)  
+
+#### Retrospectives for Fridays' Sprint Review
+To fill in weekly before the coach session:  
+* Team Retrospective (SM) [here](https://drive.google.com/drive/u/1/folders/0ANaBba2XHSjEUk9PVA)  
+* Working Hours [here](https://docs.google.com/spreadsheets/d/1tJeRmYfACsNasiCYUW21gxofQm8VSWBrSViFmBAooa8/edit?gid=0#gid=0)  
+
+Our individual retrospectives:
+* [Alonso]()  
+* [Alejandra]()  
+* [Bruno]()  
+* [Charlie]()  
+* [France](https://docs.google.com/spreadsheets/d/1X4m9ErYbMAq3tAdBy1nEJynK0bqk6DMqiZYE7FRSgU4/edit?gid=1502273491#gid=1502273491)  
+* [Harrishan]()  
+* [Laura]()  
+
+## Sprint 1
+### Usefull Documentation
+Write here what you've searched about Supabase, tests, CI, best practices, ...  
+
+## Sprint 2
+Write here what you've searched about Supabase, tests, CI, best practices, ...  
+
+# Milestones
+## Milestone 1
+Link to the deliverables [here](https://docs.google.com/spreadsheets/d/1X4m9ErYbMAq3tAdBy1nEJynK0bqk6DMqiZYE7FRSgU4/edit?gid=1502273491#gid=1502273491)  
+Write here any research or points to beware of:
+* Deliver as a "released branch" called M1, more info [here](https://github.com/swent-epfl/public/blob/main/project/M1.md#4-working-stable-apk)
+* ...
