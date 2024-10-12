@@ -24,9 +24,9 @@ Our individual retrospectives:
 * [Alonso]()  
 * [Bruno]()  
 * [Charlie](https://docs.google.com/spreadsheets/d/1tSlKLsVuA8xmm-KtqfZ_ND1e3cxSbhEN3__SBKVWCPM/edit?usp=sharing)  
-* [France](https://docs.google.com/spreadsheets/d/1X4m9ErYbMAq3tAdBy1nEJynK0bqk6DMqiZYE7FRSgU4/edit?gid=1502273491#gid=1502273491)  
+* [France](https://docs.google.com/spreadsheets/d/1X4m9ErYbMAq3tAdBy1nEJynK0bqk6DMqiZYE7FRSgU4/edit?usp=sharing)  
 * [Harrishan]()  
-* [Laura]()  
+* [Laura](https://docs.google.com/spreadsheets/d/1OGOkKi_tNPGL-49rNPTjoi3x8_XPg8YZ4MtPq_4KrbA/edit?usp=sharing)  
 
 ## Sprint 1
 ### Usefull Documentation
