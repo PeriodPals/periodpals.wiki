@@ -17,10 +17,9 @@ Friday to next Friday.
 #### Retrospectives for Fridays' Sprint Reviews
 To fill in weekly before the coach session:  
 * Team Retrospective [here](https://drive.google.com/drive/u/1/folders/0ANaBba2XHSjEUk9PVA)  
-* Working Hours [here](https://docs.google.com/spreadsheets/d/1tJeRmYfACsNasiCYUW21gxofQm8VSWBrSViFmBAooa8/edit?gid=0#gid=0)  
 
 Our individual retrospectives:
-* [Alejandra]()  
+* [Alejandra](https://docs.google.com/spreadsheets/d/1NW2qJBzQuuhdcfQT6yrEc3bqjkEvZe_BD1XzirzAov0/edit?usp=sharing)  
 * [Alonso]()  
 * [Bruno]()  
 * [Charlie](https://docs.google.com/spreadsheets/d/1tSlKLsVuA8xmm-KtqfZ_ND1e3cxSbhEN3__SBKVWCPM/edit?usp=sharing)  
