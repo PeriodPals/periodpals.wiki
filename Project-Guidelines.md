@@ -11,10 +11,7 @@ The PR should contain at least each of the following :
 
 ## Code Review Template
 Make sure each points are respected :
-- Code Quality
-- Functionality
-- Performance
-- Security
+- Important
 - Testing
 - Documentation
 - Suggestions
