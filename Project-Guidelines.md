@@ -15,6 +15,13 @@ Make sure each points are respected :
   - Code Quality
     - Readability
     - Consistency
+  - Functionality
+    - Correctness
+    - Edge Cases
+  - Performance
+    - Efficiency
+  - Security
+    - Vulnerabilities
 - Testing
 - Documentation
 - Suggestions
