@@ -9,6 +9,16 @@ The PR should contain at least each of the following :
 - Testing
 - Screenshots (if possible)
 
+## Code Review Template
+Make sure each points are respected :
+- Code Quality
+- Functionality
+- Performance
+- Security
+- Testing
+- Documentation
+- Suggestions
+
 ## Code Review
 - Major issues / improvements / minor issues
 - Ask questions when code is unclear
