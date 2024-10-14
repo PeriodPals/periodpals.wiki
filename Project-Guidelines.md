@@ -1,5 +1,6 @@
 # Guidelines
 ## PR Template
+The PR should contain at least each of the following :
 - Title
 - Description
 - Changes
