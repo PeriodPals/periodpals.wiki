@@ -21,7 +21,7 @@ To fill in weekly before the coach session:
 Our individual retrospectives:
 * [Alejandra](https://docs.google.com/spreadsheets/d/1NW2qJBzQuuhdcfQT6yrEc3bqjkEvZe_BD1XzirzAov0/edit?usp=sharing)  
 * [Alonso]()  
-* [Bruno]()  
+* [Bruno](https://docs.google.com/spreadsheets/d/1KJ0ozQu-1fHthumV6jgeYPYUMRs_MWIlEpp9g5zSeWU/edit?usp=sharing)  
 * [Charlie](https://docs.google.com/spreadsheets/d/1tSlKLsVuA8xmm-KtqfZ_ND1e3cxSbhEN3__SBKVWCPM/edit?usp=sharing)  
 * [France](https://docs.google.com/spreadsheets/d/1X4m9ErYbMAq3tAdBy1nEJynK0bqk6DMqiZYE7FRSgU4/edit?usp=sharing)  
 * [Harrishan](https://docs.google.com/spreadsheets/d/1b9-TtyFmVOOtokZl14ZcWeT5s2wWT9v_8Duxyl0i__8/edit?gid=0#gid=0) 
