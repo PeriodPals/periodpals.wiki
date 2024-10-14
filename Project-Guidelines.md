@@ -1,5 +1,13 @@
 # Guidelines
-## PR template
+## PR Template
+- Title
+- Description
+- Changes
+- Files Added/Modified/Removed
+- Dependencies Added
+- Testing
+- Screenshots (if possible)
+
 ## Code Review
 - Major issues / improvements / minor issues
 - Ask questions when code is unclear
