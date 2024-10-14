@@ -20,9 +20,7 @@ Make sure each points are respected :
     - Correctness
     - Edge Cases
   - Performance
-    - Efficiency
   - Security
-    - Vulnerabilities
 - Testing
 - Documentation
 - Suggestions
