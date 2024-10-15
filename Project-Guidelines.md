@@ -1,4 +1,5 @@
 # Guidelines
+
 ## PR Template
 The PR should contain at least each of the following :
 - Title
@@ -39,6 +40,9 @@ Make sure each points are respected :
 * Assign responsibilities to solve the problem (Scrum Master)
 * Notify the group when fixed
 * (If someone is absent, ask for clean PR)
+
+## PO Backlog maintenance
+<!--Todo-->
 
 ## Branches Naming Conventions
 ### Format
