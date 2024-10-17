@@ -1,30 +1,43 @@
 # Guidelines
 
 ## PR Template
-The PR should contain at least each of the following :
-- Title
-- Description
-- Changes
-- Files Added/Modified/Removed
-- Dependencies Added
-- Testing
-- Screenshots (if possible)
+The PR should follow this structure :
+```
+## Title
+### Description
+This PR introduces... It closes issue #...
+### Changes
+### Files 
+#### Added
+- file 1
+- file 2
+- ...
+#### Modified
+#### Removed
+### Dependencies Added
+- dependency 1 for XXX
+- ...
+### Testing
+### Screenshots (if applicable)
+```
 
 ## Code Review Template
-Make sure each points are respected :
-- Summary
-- Important (which includes)
-  - Code Quality
-    - Readability
-    - Consistency
-  - Functionality
-    - Correctness
-    - Edge Cases
-  - Performance
-  - Security
-- Testing
-- Documentation
-- Suggestions
+Make sure Code Reviews follow this structure :
+```
+### Summary
+### Important (which includes)
+#### Code Quality
+[This includes readability, consistency]
+#### Functionality
+[This includes correctness, edge cases]
+#### Performance (if applicable)
+#### Security (if applicable)
+### Testing
+### Documentation
+### Suggestions
+### Steps before merge
+[Explicit the changes you want the assignee to implement before you approve this PR]
+```
 
 ## Code Review
 - Major issues / improvements / minor issues
