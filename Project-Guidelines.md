@@ -35,7 +35,7 @@ Make sure Code Reviews follow this structure :
 ## Testing
 ## Documentation
 ## Suggestions
-## Steps before merge
+## Steps before PR approved
 [Explicit the changes you want the assignee to implement before you approve this PR]
 ```
 
