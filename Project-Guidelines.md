@@ -42,7 +42,15 @@ Make sure each points are respected :
 * (If someone is absent, ask for clean PR)
 
 ## PO Backlog maintenance
-<!--Todo-->
+
+The PB should contain : 
+
+* Epics as items with two tags: one user story tag (Epics) and one ID tag (Epic)
+   * We apply the ID tag to the corresponding tasks and user stories
+* All user stories that are not completely implemented
+
+When a user story in the PB is implemented, we place it in the corresponding "Done" section.
+At the beginning of each sprint, the PO creates tasks corresponding to the user stories/epics he wants to implement.
 
 ## Branches Naming Conventions
 ### Format
