@@ -9,7 +9,7 @@
 
 #### Retrospectives for Fridays' Sprint Reviews
 To fill in weekly before the coach session:  
-* Team Retrospective [here](https://drive.google.com/drive/u/1/folders/0ANaBba2XHSjEUk9PVA)  
+* Team Retrospective [here](https://docs.google.com/spreadsheets/d/1szdKf93JoV6y9aaq7qLUYfcqH4AR1bJ-9bVVUFvrmBE/edit?usp=sharing)  
 
 Scrum process documents:
 * Stand-up Meetings [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?gid=1885834779#gid=1885834779)
