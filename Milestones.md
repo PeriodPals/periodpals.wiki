@@ -28,5 +28,6 @@ Our individual retrospectives links:
 ## Milestone 1
 * [Link](https://www.figma.com/design/r6jgyWnwTQ6e5X1eLpeHwN/PeriodsPals?version-id=6879707394&node-id=0-1&node-type=canvas&t=GUcTiDq4oI7jouPi-0) to our Figma M1 version
 * [Link](https://excalidraw.com/#json=lnlBs2IsbkRrnxmz0vlL1,VML2k7MzPW-Jo9j7Nq6rmQ) to our architecture diagram on Excalidraw  
-  Here is the diagram:  
+* [Link]() 
+* Here is the diagram:  
 ![image](https://github.com/user-attachments/assets/162471a7-99f4-4f23-9c27-9b20c95ddcb6)
