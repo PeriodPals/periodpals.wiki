@@ -27,7 +27,8 @@ Our individual retrospectives links:
 
 ## Milestone 1
 * [Link](https://www.figma.com/design/r6jgyWnwTQ6e5X1eLpeHwN/PeriodsPals?version-id=6879707394&node-id=0-1&node-type=canvas&t=GUcTiDq4oI7jouPi-0) to our Figma M1 version
-* [Link](https://github.com/PeriodPals/periodpals/actions/runs/11399842619/artifacts/2072984444) to the APK
+* [Link](https://github.com/PeriodPals/periodpals/actions/runs/11399842619/artifacts/2072984444) to the APK (not working)
+* Here is the locally assembled apk: [link to google drive](https://drive.google.com/file/d/1I1QbR-xSU3hGHSMyiu_zBOkzHhFuTl90/view?usp=drive_link)
 * [Link](https://excalidraw.com/#json=lnlBs2IsbkRrnxmz0vlL1,VML2k7MzPW-Jo9j7Nq6rmQ) to our architecture diagram on Excalidraw 
 * [Link](https://sonarcloud.io/project/overview?id=periodpals_periodpals) to sonarcloud
 
