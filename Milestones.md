@@ -30,5 +30,6 @@ Our individual retrospectives links:
 * [Link](https://github.com/PeriodPals/periodpals/actions/runs/11399842619/artifacts/2072984444) to the APK
 * [Link](https://excalidraw.com/#json=lnlBs2IsbkRrnxmz0vlL1,VML2k7MzPW-Jo9j7Nq6rmQ) to our architecture diagram on Excalidraw 
 * [Link](https://sonarcloud.io/project/overview?id=periodpals_periodpals) to sonarcloud
+
   Here is the diagram:  
 ![image](https://github.com/user-attachments/assets/162471a7-99f4-4f23-9c27-9b20c95ddcb6)
