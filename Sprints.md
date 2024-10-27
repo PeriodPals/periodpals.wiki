@@ -6,7 +6,8 @@ Note:
 ## Sprint 3
 
 ### Sprint Goal
-* Bug fixes
-* Tests already written code
-* Have Profile's M, VM
-* Standardize code
+* Fix bugs
+* Test navigation (hidden tests)
+* Make complete tests of existing code (screens)
+* Profile's M & VM integrated to screens
+* Clean / standardize code
