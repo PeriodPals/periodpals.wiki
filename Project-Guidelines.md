@@ -1,6 +1,9 @@
 # Guidelines
 
-## PR Template
+
+## PRs
+
+### PR template
 The PR should follow this structure :
 ```
 # Title
@@ -21,7 +24,7 @@ This PR introduces... It closes issue #...
 ## Screenshots (if applicable)
 ```
 
-## Code Review Template
+### PR Review Template
 Make sure Code Reviews follow this structure :
 ```
 ## Summary
@@ -39,12 +42,45 @@ Make sure Code Reviews follow this structure :
 [Explicit the changes you want the assignee to implement before you approve this PR]
 ```
 
-## Code Review
+
+### Code Review
 - Major issues / improvements / minor issues
 - Ask questions when code is unclear
 - Prefix commentaries with tag, consistently if done : `Important` or `Nitpick` or `Question`
 - Constructive criticism. "LGMT" (Looks good to me!)
 - In **ENGLISH**
+
+
+## Task Description Template
+
+Below is the template for task descriptions. You can copy this template and use it to standardize task documentation across your project.
+
+```markdown
+### **Description:**
+Provide a brief overview of the task, its purpose, and how it fits within the current sprint or project goal. Include any necessary context for the team.
+
+### **Acceptance Criteria:**
+Specific, measurable criteria to confirm the task is complete.
+- **Functional Requirements:** Detail what must be completed, such as behaviours, outputs, or UI elements.
+- **Quality Standards:** Ensure consistency with baseline standards:
+  1. **Code Quality:** Code must follow the project's style guide and be maintainable.
+  2. **Performance Benchmarks:** Ensure the feature meets specific performance needs, like load speed or compatibility.
+  3. **Error Handling:** Include graceful handling for errors (e.g., appropriate user messages).
+- **Testing Requirements:** Specify required tests (e.g., unit, integration) and any code coverage targets if applicable.
+
+### **Preconditions:**  
+*Optional: Add any dependencies or prerequisites required before starting, like related tasks, resources, or tools, as necessary.*
+
+### **Steps to Completion:**
+Break down the task into actionable steps to guide work progression and ensure alignment with the sprint plan:
+- [ ] **Step 1:** Initial action or component setup.
+- [ ] **Step 2:** Outline intermediate steps as needed.
+- [ ] **Step 3:** Finalize task with remaining steps.
+
+### **Points to Consider / Known Risks:**  
+*Optional: List any potential risks, technical constraints, or dependencies. Mention limitations or assumptions, such as “Requires access to external API” or “Limited by current design framework,” if applicable.*
+```
+
 
 ## Communication Protocol
 * Notify the group about the problem
@@ -53,6 +89,7 @@ Make sure Code Reviews follow this structure :
 * Assign responsibilities to solve the problem (Scrum Master)
 * Notify the group when fixed
 * (If someone is absent, ask for clean PR)
+
 
 ## PO Backlog maintenance
 
@@ -65,20 +102,26 @@ The PB should contain :
 When a user story in the PB is implemented, we place it in the corresponding "Done" section.
 At the beginning of each sprint, the PO creates tasks corresponding to the user stories/epics he wants to implement.
 
+
 ## Branches Naming Conventions
+
 ### Format
 `<type>/<epic>/<description>`  
 All **lowercase**, use **slashes** (/) to indicate folders and **hyphens** (-) to separate words. For instance, `feat/authentication/view-model`  
+
 ### Types
 * “feat”: used for developing new features
 * “fix”: used to fix bugs
 * “release”: used to prepare for a new production release
 * “docs”: used to write, update or fix documentation
 * more if needed, following the [Conventional Commits](https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index) type naming convention if applicable (for consistency and ease of use)
+
 ### Epics
 Use epics as defined in the scrum board.
+
 ### Description
 The name should be descriptive and concise.
+
 
 ## Stand-Up Meetings
 Place: **BC rooms**
@@ -87,6 +130,7 @@ Place: **BC rooms**
 * Fridays 9:15 - 10:00  
 Link for Stand-Up meetings minutes [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?usp=sharing)  
 Link for Team Retrospective [here](https://docs.google.com/spreadsheets/d/1szdKf93JoV6y9aaq7qLUYfcqH4AR1bJ-9bVVUFvrmBE/edit?usp=drive_link)
+
 
 ## SM and PO Timetable
 | Date            | Milestone / Week / Sprint | Scrum Master | Product Owner |
