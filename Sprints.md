@@ -1,5 +1,3 @@
-# Sprints
-
 Note:
 * P0 tasks should have the code written by Monday, tests written by Wednesday, such that it can be fixed for Friday
 * P1 tasks should be addressed secondarily, but started before Monday (at least 30min of work on it),
