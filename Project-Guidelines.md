@@ -62,10 +62,7 @@ Provide a brief overview of the task, its purpose, and how it fits within the cu
 ### **Acceptance Criteria:**
 Specific, measurable criteria to confirm the task is complete.
 - **Functional Requirements:** Detail what must be completed, such as behaviours, outputs, or UI elements.
-- **Quality Standards:** Ensure consistency with baseline standards:
-  1. **Code Quality:** Code must follow the project's style guide and be maintainable.
-  2. **Performance Benchmarks:** Ensure the feature meets specific performance needs, like load speed or compatibility.
-  3. **Error Handling:** Include graceful handling for errors (e.g., appropriate user messages).
+- **Quality Standards:** Ensure consistency with baseline standards: code quality, performance benchmarks, error handling.
 - **Testing Requirements:** Specify required tests (e.g., unit, integration) and any code coverage targets if applicable.
 
 ### **Preconditions:**  
