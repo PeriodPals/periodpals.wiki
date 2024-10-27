@@ -5,7 +5,7 @@
 
 ### PR template
 The PR should follow this structure :
-```
+```markdown
 # Title
 ## Description
 This PR introduces... It closes issue #...
@@ -26,7 +26,7 @@ This PR introduces... It closes issue #...
 
 ### PR Review Template
 Make sure Code Reviews follow this structure :
-```
+```markdown
 ## Summary
 ## Important (which includes)
 #### Code Quality
@@ -53,6 +53,7 @@ Make sure Code Reviews follow this structure :
 
 ## Task Description Template
 
+### "Big" task description
 Below is the template for task descriptions. You can copy this template and use it to standardize task documentation across your project.
 
 ```markdown
@@ -76,6 +77,17 @@ Break down the task into actionable steps to guide work progression and ensure a
 
 ### **Points to Consider / Known Risks:**  
 *Optional: List any potential risks, technical constraints, or dependencies. Mention limitations or assumptions, such as “Requires access to external API” or “Limited by current design framework,” if applicable.*
+```
+
+### "Subtask" description
+```markdown
+### **Description:**
+Brief description.
+
+### **Steps:**
+- [ ] Step 1
+- [ ] Step 2
+- [ ] Step 3
 ```
 
 
