@@ -6,4 +6,7 @@ Note:
 ## Sprint 3
 
 ### Sprint Goal
+* Bug fixes
+* Tests already written code
 * Have Profile's M, VM
+* Standardize code
