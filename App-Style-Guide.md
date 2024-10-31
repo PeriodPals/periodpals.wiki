@@ -73,3 +73,5 @@ These are the very basic rules to follow when implementing the design.
     - **Component tokens**: The design attributes assigned to elements in a component, such as the color of a button icon
 
 
+## Theme
+From #16 [comments](https://github.com/PeriodPals/periodpals/issues/16#issuecomment-2411557414)
