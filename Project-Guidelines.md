@@ -149,8 +149,8 @@ Link for Team Retrospective [here](https://docs.google.com/spreadsheets/d/1szdKf
 | 21 Oct - 27 Oct | Vacation                  | Alonso       | Harrishan     |
 | 28 Oct - 3 Nov  | M1 / W7 / S3              | Laura        | France        |
 | 4 Nov - 10 Nov  | M2 / W8 / S4              | Bruno        | Alonso        |
-| 11 Nov - 17 Nov | M2 / W9 / S5              | France       | Alejandra     |
-| 18 Nov - 24 Nov | M2 / W10 / S6             | Alonso       | Charlie       |
+| 11 Nov - 17 Nov | M2 / W9 / S7              | Alonso       | Charlie       |
+| 18 Nov - 24 Nov | M2 / W10 / S6             | France       | Alejandra     |
 | 25 Nov - 1 Dec  | M3 / W11 / S7             | Bruno        | Laura         |
 | 2 Dec - 8 Dec   | M3 / W12 / S8             | Harrishan    | Alonso        |
 | 9 Dec - 15 Dec  | M4 / W13 / S9             | Alejandra    | France        |
