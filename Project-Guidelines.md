@@ -82,7 +82,7 @@ Break down the task into actionable steps to guide work progression and ensure a
 ### "Subtask" description
 ```markdown
 ### **Description:**
-Brief description.
+This is a subtask from #000.Brief description.
 
 ### **Steps:**
 - [ ] Step 1
