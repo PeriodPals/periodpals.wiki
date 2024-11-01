@@ -41,8 +41,8 @@ Make sure Code Reviews follow this structure :
 [Explicit the changes you want the assignee to implement before you approve this PR]
 ```
 
-### Supertask description
-Below is the template for task descriptions. You can copy this template and use it to standardize task documentation across your project.
+### Task description
+Below is the template for task descriptions. For subtasks, see below.
 
 ```markdown
 ### Description:
