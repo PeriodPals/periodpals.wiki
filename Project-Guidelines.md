@@ -1,12 +1,13 @@
 # Guidelines
 
-
-## PRs
+## Templates
 
 ### PR template
+The PR title should follow <branch name> : Actual title  
 The PR should follow this structure :
 ```markdown
-# Title
+# Actual title
+[if the PR is still a draft] **This PR is still a WIP**
 ## Description
 This PR introduces... It closes issue #...
 ## Changes
@@ -24,7 +25,7 @@ This PR introduces... It closes issue #...
 ## Screenshots (if applicable)
 ```
 
-### PR Review Template
+### Review Template
 Make sure Code Reviews follow this structure :
 ```markdown
 ## Summary
@@ -42,54 +43,51 @@ Make sure Code Reviews follow this structure :
 [Explicit the changes you want the assignee to implement before you approve this PR]
 ```
 
-
-### Code Review
-- Major issues / improvements / minor issues
-- Ask questions when code is unclear
-- Prefix commentaries with tag, consistently if done : `Important` or `Nitpick` or `Question`
-- Constructive criticism. "LGMT" (Looks good to me!)
-- In **ENGLISH**
-
-
-## Task Description Template
-
-### "Big" task description
+### Supertask description
 Below is the template for task descriptions. You can copy this template and use it to standardize task documentation across your project.
 
 ```markdown
-### **Description:**
+### Description:
 Provide a brief overview of the task, its purpose, and how it fits within the current sprint or project goal. Include any necessary context for the team.
 
-### **Acceptance Criteria:**
+### Done:
 Specific, measurable criteria to confirm the task is complete.
-- **Functional Requirements:** Detail what must be completed, such as behaviours, outputs, or UI elements.
+- **Functional Requirements:** Detail what must be completed, such as behaviors, outputs, or UI elements.
 - **Quality Standards:** Ensure consistency with baseline standards: code quality, performance benchmarks, error handling.
 - **Testing Requirements:** Specify required tests (e.g., unit, integration) and any code coverage targets if applicable.
 
-### **Preconditions:**  
-*Optional: Add any dependencies or prerequisites required before starting, like related tasks, resources, or tools, as necessary.*
+### Preconditions:
+Optional: Add any dependencies or prerequisites required before starting, like related tasks, resources, or tools, as necessary.
 
-### **Steps to Completion:**
-Break down the task into actionable steps to guide work progression and ensure alignment with the sprint plan:
-- [ ] **Step 1:** Initial action or component setup.
-- [ ] **Step 2:** Outline intermediate steps as needed.
-- [ ] **Step 3:** Finalize task with remaining steps.
+### Steps to Completion:
+Break down the task into actionable steps. Make sure those steps are separable so that you can easily create subtasks/subissues from these:
+- [ ] ...
+- [ ] ...
+- [ ] ...
 
-### **Points to Consider / Known Risks:**  
-*Optional: List any potential risks, technical constraints, or dependencies. Mention limitations or assumptions, such as “Requires access to external API” or “Limited by current design framework,” if applicable.*
+### Points to Consider / Known Risks:
+Optional: List any potential risks, technical constraints, or dependencies. Mention limitations or assumptions, such as “Requires access to external API” or “Limited by current design framework,” if applicable.
 ```
 
-### "Subtask" description
+### Subtask description
 ```markdown
-### **Description:**
-This is a subtask from #000.Brief description.
+### Description:
+This is a subtask from #000. Brief description.
 
-### **Steps:**
-- [ ] Step 1
-- [ ] Step 2
-- [ ] Step 3
+### Done:
+- ...
+- ...
+- ...
 ```
 
+## Guidelines
+### PR
+For most tasks, a PR should be small, touch few files and have few commits. Don't forget to add labels. Draft a PR as soon as possible (from 1st commit), then mark it as ready for review only when you're finished with it. If you have changes to make following a blocking review, mark it as draft again.  
+Try to link every PR to an issue but if not possible, don't forget to add the PR itself to the Scrum Board (Sidebar > Project > Scrum Board 
+ then add the corresponding task tags).
+
+### Review
+Ask questions when code is unclear. Be constructive and complimentary. Prefix code comments with "nitpick" if unimportant. "LGTM" if you have no remarks.
 
 ## Communication Protocol
 * Notify the group about the problem
@@ -100,8 +98,7 @@ This is a subtask from #000.Brief description.
 * (If someone is absent, ask for clean PR)
 
 
-## PO Backlog maintenance
-
+## Product Backlog maintenance
 The PB should contain : 
 
 * Epics as items with two tags: one user story tag (Epics) and one ID tag (Epic)
@@ -114,21 +111,21 @@ At the beginning of each sprint, the PO creates tasks corresponding to the user 
 
 ## Branches Naming Conventions
 
-### Format
+#### Format
 `<type>/<epic>/<description>`  
 All **lowercase**, use **slashes** (/) to indicate folders and **hyphens** (-) to separate words. For instance, `feat/authentication/view-model`  
 
-### Types
+#### Types
 * “feat”: used for developing new features
 * “fix”: used to fix bugs
 * “release”: used to prepare for a new production release
 * “docs”: used to write, update or fix documentation
 * more if needed, following the [Conventional Commits](https://kapeli.com/cheat_sheets/Conventional_Commits.docset/Contents/Resources/Documents/index) type naming convention if applicable (for consistency and ease of use)
 
-### Epics
+#### Epics
 Use epics as defined in the scrum board.
 
-### Description
+#### Description
 The name should be descriptive and concise.
 
 
@@ -137,16 +134,13 @@ Place: **BC rooms**
 * Mondays 10:15 - 10:30
 * Wednesdays 10:15 - 10:30 
 * Fridays 9:15 - 10:00  
-Link for Stand-Up meetings minutes [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?usp=sharing)  
-Link for Team Retrospective [here](https://docs.google.com/spreadsheets/d/1szdKf93JoV6y9aaq7qLUYfcqH4AR1bJ-9bVVUFvrmBE/edit?usp=drive_link)
-
 
 ## SM and PO Timetable
 | Date            | Milestone / Week / Sprint | Scrum Master | Product Owner |
 |-----------------|---------------------------|--------------|---------------|
 | 7 Oct - 13 Oct  | M1 / W5 / S1              | Alejandra    | Bruno         |
 | 14 Oct - 20 Oct | M1 / W6 / S2              | Charlie      | Laura         |
-| 21 Oct - 27 Oct | Vacation                  | Alonso       | Harrishan     |
+| 21 Oct - 27 Oct | Vacation                  | -            | -             |
 | 28 Oct - 3 Nov  | M2 / W7 / S3              | Laura        | France        |
 | 4 Nov - 10 Nov  | M2 / W8 / S4              | Bruno        | Alonso        |
 | 11 Nov - 17 Nov | M2 / W9 / S7              | Alonso       | Charlie       |
