@@ -36,6 +36,7 @@ Our individual retrospectives links:
 ![image](https://github.com/user-attachments/assets/162471a7-99f4-4f23-9c27-9b20c95ddcb6)
 
 ## Milestone 2 - 15.11.2024
+### To be done for M2 !!
 * [ ] Sensor working properly.
 * [ ] Everything connected to database.
 * [ ] Whole alert thing should work properly.
