@@ -25,7 +25,7 @@ Our individual retrospectives links:
 * [Laura](https://docs.google.com/spreadsheets/d/1OGOkKi_tNPGL-49rNPTjoi3x8_XPg8YZ4MtPq_4KrbA/edit?usp=sharing)  
 
 
-## Milestone 1
+## Milestone 1 - 18.10.2024
 * [Link](https://www.figma.com/design/r6jgyWnwTQ6e5X1eLpeHwN/PeriodsPals?version-id=6879707394&node-id=0-1&node-type=canvas&t=GUcTiDq4oI7jouPi-0) to our Figma M1 version
 * [Link](https://github.com/PeriodPals/periodpals/actions/runs/11399842619/artifacts/2072984444) to the APK (not working)
 * Here is the locally assembled apk: [link to google drive](https://drive.google.com/file/d/1I1QbR-xSU3hGHSMyiu_zBOkzHhFuTl90/view?usp=drive_link)
