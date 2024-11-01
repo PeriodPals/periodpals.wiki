@@ -1,5 +1,3 @@
-# Guidelines
-
 ## Templates
 
 ### PR template
