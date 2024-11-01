@@ -38,7 +38,9 @@ Our individual retrospectives links:
 ## Milestone 2 - 15.11.2024
 ### To be done for M2
 * [ ] Sensor working properly.
-* [ ] Everything connected to database.
+* [ ] Everything connected to database (no hard coded variables).
 * [ ] Whole alert thing should work properly.
+  * [ ] User can send.
+  * [ ] User can receive and accept.
 * [ ] Profile need to be done.
 * [ ] Offline mode.
