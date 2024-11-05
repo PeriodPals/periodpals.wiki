@@ -35,7 +35,10 @@ Our individual retrospectives links:
   Here is the diagram:  
 ![image](https://github.com/user-attachments/assets/162471a7-99f4-4f23-9c27-9b20c95ddcb6)
 
+
 ## Milestone 2 - 15.11.2024
+M2 deliverables [here](https://github.com/swent-epfl/public/blob/main/project/M2.md#project-milestone-m2).
+
 ### To be done for M2
 * [ ] Sensor working properly.
 * [ ] Everything connected to database (no hard coded variables).
