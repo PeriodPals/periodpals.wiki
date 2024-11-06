@@ -37,7 +37,10 @@ Our individual retrospectives links:
 
 
 ## Milestone 2 - 15.11.2024
-M2 deliverables [here](https://github.com/swent-epfl/public/blob/main/project/M2.md#project-milestone-m2).
+### M2 deliverables
+Link to GitHub page [here](https://github.com/swent-epfl/public/blob/main/project/M2.md#project-milestone-m2).  
+- [ ] Updated [Figma](https://www.figma.com/team_invite/redeem/MnyBeEvw4fKH4aV5aVBpPb) reflecting the current state of our app, instructions from M1 [here](https://github.com/swent-epfl/public/blob/main/project/M1.md#1-figma) ➡︎ linked from our GitHub wiki. (*Probably also try to make a M2 version history.*)
+- [ ] Updated [architecture diagram]() reflecting the current state of our app, instructions from M1[here]() ➡︎ linked from our GitHub wiki.
 
 ### To be done for M2
 * [ ] Sensor working properly.
