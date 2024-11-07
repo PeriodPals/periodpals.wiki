@@ -1,5 +1,58 @@
 # App Style Guide
 
+## General Padding and Typograohy
+
+```kotlin
+Scaffold(modifier = Modifier.fillMaxSize().testTag(SCREEN) {
+  LazyColumn(
+    modifier = Modifier.fillMaxSize().padding(horizontal = MaterialTheme.dimens.large,vertical = MaterialTheme.dimens.medium3),
+    horizontalAlignment = Alignment.CenterHorizontally,
+    verticalArrangement = Arrangement.spacedBy(MaterialTheme.dimens.medium1, Alignment.CenterVertically)) {
+    // Implementation of the screen
+  }
+} 
+```
+
+```kotlin
+// Outlined Text Fields, example with email
+var isFocused by remember { mutableStateOf(false) }
+
+OutlinedTextField(
+  modifier =
+    Modifier.fillMaxWidth().wrapContentHeight().testTag(testTag).onFocusEvent { focusState ->
+      isFocused = focusState.isFocused
+    },
+    value = email,
+    onValueChange = onEmailChange,
+    textStyle = MaterialTheme.typography.labelMedium,
+    label = {
+      Text(
+        text = "Email",
+        style =
+          if (isFocused || email.isNotEmpty()) MaterialTheme.typography.labelSmall
+          else MaterialTheme.typography.labelMedium)
+  })
+```
+
+```kotlin
+// General instruction texts
+Text(
+  modifier = Modifier.fillMaxWidth().wrapContentHeight().testTag(testTag),
+  text = ...,
+  textAlign = TextAlign.Center,
+  style = MaterialTheme.typography.bodyLarge)
+```
+
+```kotlin
+// Buttons
+Button(
+  modifier = Modifier.wrapContentSize().testTag(testTag),
+  onClick = ...,
+  shape = RoundedCornerShape(50)) {
+    Text(text = text, color = Color.White, style = MaterialTheme.typography.bodyMedium)
+  }
+```
+
 The purpose of this page is to 
 - serve as a reference for the style that the app should follow
 - be consistent with the app style
