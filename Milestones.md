@@ -50,7 +50,7 @@ Link to GitHub page [here](https://github.com/swent-epfl/public/blob/main/projec
   > We will evaluate the Increment for each of your three Sprints and assess the amount of value it delivers to the app, from the perspective of the PB. You need to meaningfully increase the value of your app with every Sprint.
 - [ ] Sprint 6 Backlog ➡︎ *GitHub [Scrum Board](https://github.com/orgs/PeriodPals/projects/4)*.
   Link to M1 instructions [here](https://github.com/swent-epfl/public/blob/main/project/M1.md#3-product-and-sprint-backlogs-pb-and-sb).
-- [ ] Code repo with functional CI pipeline.
+- [x] Code repo with functional CI pipeline.
 - [ ] Code analysed by Sonar ➡︎ *GitHub*.
 - [ ] Code tested with at least **2 meaningful end-to-end tests** (including the one from M1) ➡︎ *GitHub*.
 - [ ] >80% line test coverage ➡︎ *GitHub*.
