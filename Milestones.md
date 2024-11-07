@@ -59,10 +59,10 @@ Link to GitHub page [here](https://github.com/swent-epfl/public/blob/main/projec
 - [ ] Scrum process documents ➡︎ *Google sheets* shared with swent-staff@dslab.org and linked from our GitHub wiki:
   - [ ] One documented Stand-up Meeting / sprint (3, 4, 5),
   - [ ] One documented Sprint Retrospective / sprint (3, 4, 5).
-- [ ] Implementation ➡︎ *GitHub*
-  - [ ] Uses ≥1 public cloud service (e.g. Firebase),
-  - [ ] Uses ≥1 phone sensor (e.g., GPS, camera, mic, ...),
-  - [ ] Has a concept of authentication.
+- [x] Implementation ➡︎ *GitHub*
+  - [x] Uses ≥1 public cloud service (e.g. Firebase),
+  - [x] Uses ≥1 phone sensor (e.g., GPS, camera, mic, ...),
+  - [x] Has a concept of authentication.
 
 #### Individual
 > Enter in the Moodle form the PRs you merged and the PR reviews you completed.
