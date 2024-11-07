@@ -5,10 +5,11 @@
 ```kotlin
 Scaffold(modifier = Modifier.fillMaxSize().testTag(SCREEN) {
   LazyColumn(
-    modifier = Modifier.fillMaxSize().padding(horizontal = MaterialTheme.dimens.large,vertical = MaterialTheme.dimens.medium3),
+    modifier = Modifier.fillMaxSize().padding(horizontal = MaterialTheme.dimens.medium1,vertical = MaterialTheme.dimens.small3),
     horizontalAlignment = Alignment.CenterHorizontally,
     verticalArrangement = Arrangement.spacedBy(MaterialTheme.dimens.medium1, Alignment.CenterVertically)) {
     // Implementation of the screen
+    // If more padding, use small3
   }
 } 
 ```
