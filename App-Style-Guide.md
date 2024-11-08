@@ -1,6 +1,12 @@
 # App Style Guide
 
-## General Padding and Typograohy
+## General Padding and Typography
+
+### Typographies
+The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
+- `headLineMedium`
+
+### Example templates
 
 ```kotlin
 Scaffold(modifier = Modifier.fillMaxSize().testTag(SCREEN) {
