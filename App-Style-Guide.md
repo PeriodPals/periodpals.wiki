@@ -2,9 +2,21 @@
 
 ## General Padding and Typography
 
+### Padding
+
+
 ### Typographies
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
-- `headLineMedium`
+- `headLineMedium` ➡︎ for `Button` (excepted the authentication ones),
+- `titleLarge` ➡︎ for the `AuthenticationWelcomeText`,
+- `titleMedium` ➡︎ for the `TopAppBar` title,
+- `bodyLarge` ➡︎ for the **short** instructions on screens,
+- `bodyMedium` ➡︎ for longer instructions on screens (also used for authentication buttons),
+- `labelLarge` ➡︎ for `placeholder` and `textStyle = MaterialTheme.dimens.labelLarge` in `OutlinedTextField` for example,
+- `labelMedium` ➡︎ for `label` in `OutlinedTextField` for example,
+- `labelSmall` ➡︎ for the `BottomNavigationBar` texts.
+
+If further typographies will be needed, the above will be updated.
 
 ### Example templates
 
