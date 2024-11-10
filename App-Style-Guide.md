@@ -1,5 +1,12 @@
 # App Style Guide
 
+The purpose of this page is to 
+- serve as a reference for the style that the app should follow
+- be consistent with the app style
+
+This page can be constantly updated, modified and re-discussed along the development of the app!
+
+
 ## General Padding and Typography
 
 ### Padding
@@ -90,15 +97,9 @@ Button(
   }
 ```
 
-The purpose of this page is to 
-- serve as a reference for the style that the app should follow
-- be consistent with the app style
-
-This page can be constantly updated, modified and re-discussed along the development of the app!
- 
-_Note: This wiki page is mostly a paraphrasing and summary of the style guide found in https://m3.material.io/_.
 
 ## Basic Rules
+_Note: This wiki page is mostly a paraphrasing and summary of the style guide found in https://m3.material.io/_.
 
 These are the very basic rules to follow when implementing the design.
 
