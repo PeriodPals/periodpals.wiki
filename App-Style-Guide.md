@@ -3,6 +3,40 @@
 ## General Padding and Typography
 
 ### Padding
+```kotlin
+Scaffold(
+  modifier = Modifier.fillMaxSize().testTag(SCREEN),
+  topBar = { TopAppBar(title = SCREEN_TITLE) },
+  bottomBar = {
+    BottomNavigationMenu(
+      onTabSelect = { route -> navigationActions.navigateTo(route) },
+      tabList = LIST_TOP_LEVEL_DESTINATION,
+      selectedItem = navigationActions.currentRoute(),
+    )
+  },
+) { paddingValues ->
+  LazyColumn(
+    modifier =
+      Modifier.fillMaxSize().padding(paddingValues)
+        .padding(
+          start = MaterialTheme.dimens.medium3,
+          top = MaterialTheme.dimens.small3,
+          end = MaterialTheme.dimens.medium3),
+    horizontalAlignment = Alignment.CenterHorizontally,
+    verticalArrangement = Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
+  ) {
+    // Components on the screen should have no padding.
+    // However, e.g. profile section, if you need more padding, it should be as follow
+    Text(
+      text = ...,
+      modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1,
+    )
+  }
+}
+```
+```kotlin
+Scaffold(modifier = Modifier.fillMaxSize().testTag(SCREEN)) {...}
+```
 
 
 ### Typographies
