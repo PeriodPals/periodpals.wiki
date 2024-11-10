@@ -34,10 +34,6 @@ Scaffold(
   }
 }
 ```
-```kotlin
-Scaffold(modifier = Modifier.fillMaxSize().testTag(SCREEN)) {...}
-```
-
 
 ### Typographies
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
@@ -55,35 +51,23 @@ If further typographies will be needed, the above will be updated.
 ### Example templates
 
 ```kotlin
-Scaffold(modifier = Modifier.fillMaxSize().testTag(SCREEN) {
-  LazyColumn(
-    modifier = Modifier.fillMaxSize().padding(horizontal = MaterialTheme.dimens.medium1,vertical = MaterialTheme.dimens.small3),
-    horizontalAlignment = Alignment.CenterHorizontally,
-    verticalArrangement = Arrangement.spacedBy(MaterialTheme.dimens.medium1, Alignment.CenterVertically)) {
-    // Implementation of the screen
-    // If more padding, use small3
-  }
-} 
-```
-
-```kotlin
 // Outlined Text Fields, example with email
 var isFocused by remember { mutableStateOf(false) }
 
 OutlinedTextField(
   modifier =
-    Modifier.fillMaxWidth().wrapContentHeight().testTag(testTag).onFocusEvent { focusState ->
+   Modifier.fillMaxWidth().wrapContentHeight().testTag(testTag).onFocusEvent { focusState ->
       isFocused = focusState.isFocused
-    },
-    value = email,
-    onValueChange = onEmailChange,
-    textStyle = MaterialTheme.typography.labelMedium,
-    label = {
-      Text(
-        text = "Email",
-        style =
-          if (isFocused || email.isNotEmpty()) MaterialTheme.typography.labelSmall
-          else MaterialTheme.typography.labelMedium)
+   },
+   value = email,
+   onValueChange = onEmailChange,
+   textStyle = MaterialTheme.typography.labelMedium,
+   label = {
+     Text(
+       text = "Email",
+       style =
+         if (isFocused || email.isNotEmpty()) MaterialTheme.typography.labelSmall
+         else MaterialTheme.typography.labelMedium)
   })
 ```
 
