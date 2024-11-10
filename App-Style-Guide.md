@@ -1,5 +1,3 @@
-# App Style Guide
-
 The purpose of this page is to 
 - serve as a reference for the style that the app should follow
 - be consistent with the app style
