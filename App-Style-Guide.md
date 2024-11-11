@@ -94,9 +94,11 @@ Text(
 Button(
   modifier = Modifier.wrapContentSize().testTag(testTag),
   onClick = ...,
-  shape = RoundedCornerShape(50)) {
-    Text(text = text, color = Color.White, style = MaterialTheme.typography.bodyMedium)
-  }
+  enable = true,
+  shape = RoundedCornerShape(50),
+) {
+  Text(text = text, color = Color.White, style = MaterialTheme.typography.bodyMedium)
+}
 ```
 
 
