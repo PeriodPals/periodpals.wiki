@@ -97,7 +97,7 @@ Button(
   enable = true,
   shape = RoundedCornerShape(50),
 ) {
-  Text(text = text, color = Color.White, style = MaterialTheme.typography.bodyMedium)
+  Text(text = text, style = MaterialTheme.typography.bodyMedium)
 }
 ```
 
