@@ -34,10 +34,12 @@ Scaffold(
   ) {
     // Components on the screen should have no padding.
     // However, e.g. profile section, if you need more padding, it should be as follow
-    Text(
-      text = ...,
-      modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1,
-    )
+    item {
+      Text(
+        text = ...,
+        modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1,
+      )
+    }
   }
 }
 ```
