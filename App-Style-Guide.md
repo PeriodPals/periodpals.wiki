@@ -145,6 +145,14 @@ Card(
 Here's a link to [Color system](https://m3.material.io/styles/color/system/how-the-system-works).  
 Here's a link to [Color roles](https://m3.material.io/styles/color/roles).
 
+| Primary              | Secondary              | Tertiary              | Error              | Background ?   | Surface            |
+|----------------------| -----------------------|-----------------------|--------------------|----------------|--------------------|
+| `primary`            | `secondary`            | `tertiary`            | `error`            | `background`   | `surface`          |
+| `onPrimary`          | `onSecondary`          | `onTertiary`          | `onError`          | `onBackground` | `onSurface`        |
+| `primaryContainer`   | `secondaryContainer`   | `tertiaryContainer`   | `errorContainer`   | -              | `surfaceVariant`   |
+| `onPrimaryContainer` | `onSecondaryContainer` | `onTertiaryContainer` | `onErrorContainer` | -              | `onSurfaceVariant` |
+
+
 ## Basic Rules
 _Note: This wiki page is mostly a paraphrasing and summary of the style guide found in https://m3.material.io/_.
 
