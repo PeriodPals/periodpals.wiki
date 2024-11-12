@@ -143,7 +143,7 @@ Card(
 
 ## Color Scheme
 Here's a link to [Color system](https://m3.material.io/styles/color/system/how-the-system-works).  
-Here's a link to [Color roles](https://m3.material.io/styles/color/roles).
+For best practices, see [Color roles](https://m3.material.io/styles/color/roles) or see [this](https://github.com/PeriodPals/periodpals/issues/179#issuecomment-2470225823) comment in issue #179.
 
 | Primary              | Secondary              | Tertiary              | Error              |
 |----------------------| -----------------------|-----------------------|--------------------|
