@@ -16,7 +16,7 @@ This page can be constantly updated, modified and re-discussed along the develop
 | `small1`               | 0.dp          | Spacing between SOME (not all) elements of alerts cards <br> In small button (edit alert), space between the icon and the text. |
 | `small2`               | 0.dp          | `Scaffold`'s `LazyColumn` vertically `spacedBy()`. <br> Add spacing to the top of a component on a screen (see `ProfileSection`) <br> In a button, space between the icon and the text. |
 | `small3`               | 0.dp          | `Scaffold`'s `LazyColumn` vertical padding. <br> `Card`'s horizontal padding (and spacing for alert item). |
-| `medium1`              | 0.dp          | Auth screens' padding between welcome text, box, and "Not yet registered". <br> Auth's `Box` horizontal padding. |
+| `medium1`              | 0.dp          | Auth screens' in-between padding. <br> Auth's `Box` horizontal padding. |
 | `medium2`              | 0.dp          | Not yet used.                                           |
 | `medium3`              | 0.dp          | `Scaffold`'s `LazyColumn` horizontal padding.           |
 | `large`                | 0.dp          | Auth screen's `LazyColumn`'s horizontal padding.        |
