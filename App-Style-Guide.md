@@ -7,9 +7,7 @@ The purpose of this page is to
 This page can be constantly updated, modified and re-discussed along the development of the app!
 
 
-## General Padding and Typography
-
-### Padding
+## Padding
 | Variable Name          | Default Value | Description/Usage                                       |
 |------------------------|---------------|---------------------------------------------------------|
 | `extraSmall`           | 0.dp          | Not yet used.                                           |
@@ -30,7 +28,26 @@ This page can be constantly updated, modified and re-discussed along the develop
 | `profilePictureSize`   | 190.dp        | `GlideImage`'s `Modifier.size(...)`.                    |
 
 
-#### **IMPORTANT: the layout of the scaffold**
+## Typographies
+The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
+| Text Style        | Usage                                                  | Example                                           |
+|-------------------|--------------------------------------------------------|---------------------------------------------------|
+| `headlineMedium`  | Big `Button`s                                          | `CreateAlertScreen`'s `Button`                    |
+| `headlineSmall`   | `TabRow`'s `Tab` text                                  | `Tab`s in `AlertListsScreen`                      |
+| `titleLarge`      | Extra big textx                                        | `AuthenticationWelcomeText`                       |
+| `titleMedium`     | `TopAppBar` title                                      | `TopAppBar`'s title `Text`                        |
+| `titleSmall`      | "Sections" on screens                                  | "Name" field on `ProfileScreen`, `ProfileSection` |
+| `bodyLarge`       | **Short** and big instructions on screens              | Authentication screens' instruction texts         |
+| `bodyMedium`      | Smaller / long instructions on screens <br> Normal buttons | Profile's description and save button             |
+| `labelLarge`      | `placeholder` in `OutlinedTextField` + `DropDownMenu`s | `OutlinedTextField`s, `DropdownMenu`s <br> Alert's name |
+| `labelMedium`     | `label` in `OutlinedTextField` + `DropDownMenu`s       | `OutlinedTextField`s, `DropdownMenu`s <br> Alert's data & edit button text |
+| `labelSmall`      | `BottomNavigationBar`s texts                           | `NavigationBarItem`'s label's text                |
+
+If further typographies will be needed, the above will be updated.
+
+
+## Example templates
+### **IMPORTANT: the layout of the scaffold**
 ```kotlin
 Scaffold(
   modifier = Modifier.fillMaxSize().testTag(SCREEN),
@@ -62,27 +79,7 @@ Scaffold(
 }
 ```
 
-
-### Typographies
-The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
-| Text Style        | Usage                                                  | Example                                           |
-|-------------------|--------------------------------------------------------|---------------------------------------------------|
-| `headlineMedium`  | Big `Button`s                                          | `CreateAlertScreen`'s `Button`                    |
-| `headlineSmall`   | `TabRow`'s `Tab` text                                  | `Tab`s in `AlertListsScreen`                      |
-| `titleLarge`      | Extra big textx                                        | `AuthenticationWelcomeText`                       |
-| `titleMedium`     | `TopAppBar` title                                      | `TopAppBar`'s title `Text`                        |
-| `titleSmall`      | "Sections" on screens                                  | "Name" field on `ProfileScreen`, `ProfileSection` |
-| `bodyLarge`       | **Short** and big instructions on screens              | Authentication screens' instruction texts         |
-| `bodyMedium`      | Smaller / long instructions on screens <br> Normal buttons | Profile's description and save button             |
-| `labelLarge`      | `placeholder` in `OutlinedTextField` + `DropDownMenu`s | `OutlinedTextField`s, `DropdownMenu`s <br> Alert's name |
-| `labelMedium`     | `label` in `OutlinedTextField` + `DropDownMenu`s       | `OutlinedTextField`s, `DropdownMenu`s <br> Alert's data & edit button text |
-| `labelSmall`      | `BottomNavigationBar`s texts                           | `NavigationBarItem`'s label's text                |
-
-
-If further typographies will be needed, the above will be updated.
-
-### Example templates
-
+### Other components
 ```kotlin
 // Outlined Text Fields, example with email
 var isFocused by remember { mutableStateOf(false) }
@@ -125,7 +122,6 @@ Button(
 }
 ```
 
-
 ```kotlin
 Card(
   modifier =
@@ -144,6 +140,9 @@ Card(
   }
 }
 ```
+
+## Color Scheme
+
 
 
 ## Basic Rules
