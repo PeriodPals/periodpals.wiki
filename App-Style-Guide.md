@@ -142,7 +142,7 @@ Card(
 ```
 
 ## Color Scheme
-Here's a link to [Color system](https://m3.material.io/styles/color/system/how-the-system-works).
+Here's a link to [Color system](https://m3.material.io/styles/color/system/how-the-system-works).  
 Here's a link to [Color roles](https://m3.material.io/styles/color/roles).
 
 ## Basic Rules
