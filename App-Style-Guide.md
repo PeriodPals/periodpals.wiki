@@ -142,48 +142,8 @@ Card(
 ```
 
 ## Color Scheme
-Light and Dark `ColorScheme` have parameters :
-| **Parameter**             | **Usage**                                                              |
-|---------------------------|------------------------------------------------------------------------|
-| `primary`                 | Displayed most frequently, `primary` background.                       |
-| `onPrimary`               | `Text` & `Icon` on `primary` background elements.                      |
-| `primaryContainer`        | Containers (e.g. sections / cards) on `primary`.                       |
-| `onPrimaryContainer`      | `Text` & `Icon` on `primaryContainer` background elements.             |
-| | |
-| `secondary`               | `FloatingActionButton`, selection controls, highlighting selected text, links and headlines. |
-| `onSecondary`             | Color used for text/icons on secondary background elements, providing readability on secondary UI components. |
-| `secondaryContainer`      | Background color for containers with a secondary color, providing a distinct section for secondary content. |
-| `onSecondaryContainer`    | Color used for text/icons on secondary container background elements. |
-| `tertiary`                | Tertiary color used for accent elements or special UI components that need to stand out. |
-| `onTertiary`              | Text/icons color for tertiary background elements, ensuring accessibility and readability. |
-| `tertiaryContainer`       | Background color for tertiary-themed containers or cards, making them distinct in design. |
-| `onTertiaryContainer`     | Color used for text/icons on tertiary container background elements. |
-| `error`                   | Color used to represent error states, warning messages, or alerts. |
-| `onError`                 | Text/icons color used for error messages, ensuring legibility on error backgrounds. |
-| `errorContainer`          | Background color for error states, like error boxes or alert containers. |
-| `onErrorContainer`        | Color used for text/icons on error container background elements. |
-| `background`              | General background color for the screen or larger surfaces, providing a consistent overall look. |
-| `onBackground`            | Text/icons color used on background elements, ensuring good contrast for readability. |
-| `surface`                 | Color for surfaces like cards, modals, and dialogs, creating the primary content area of the UI. |
-| `onSurface`               | Text/icons color used on surface elements, ensuring readability over surface background colors. |
-| `surfaceVariant`          | Variant color used for surfaces that are visually distinct but still part of the general content structure. |
-| `onSurfaceVariant`        | Color for text/icons on surface variant background elements, ensuring contrast. |
-| `outline`                 | Used for outlining components or borders, providing a subtle visual separation. |
-| `outlineVariant`          | Color for variant outlines or borders, often for secondary or less prominent components. |
-| `scrim`                   | Used for a dark overlay effect, often for dimming the background or modal effects. |
-| `inverseSurface`          | Color for surfaces in dark mode or inverse themes, providing a dark background for components in such modes. |
-| `inverseOnSurface`        | Color used for text/icons on inverse surfaces, ensuring contrast in dark modes. |
-| `inversePrimary`          | Color for primary UI elements in inverse or dark mode themes. |
-| `surfaceDim`              | Dimmed surface color used for inactive or less prominent content, often in disabled states. |
-| `surfaceBright`           | Bright surface color used for highlighted or active content, providing a high contrast for visibility. |
-| `surfaceContainerLowest`  | Used for the lowest level of containers in a design hierarchy, providing subtle differentiation. |
-| `surfaceContainerLow`     | Color for low-level container surfaces, slightly elevated but not as prominent as higher containers. |
-| `surfaceContainer`        | Default container surface color, used for most general containers in the UI. |
-| `surfaceContainerHigh`    | Color for high-level container surfaces, often elevated or with high prominence. |
-| `surfaceContainerHighest` | Used for the highest level of container surfaces, providing maximum elevation or prominence. |
-
-
-
+Here's a link to [Color system](https://m3.material.io/styles/color/system/how-the-system-works).
+Here's a link to [Color roles](https://m3.material.io/styles/color/roles).
 
 ## Basic Rules
 _Note: This wiki page is mostly a paraphrasing and summary of the style guide found in https://m3.material.io/_.
