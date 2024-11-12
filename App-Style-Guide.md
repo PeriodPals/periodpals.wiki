@@ -145,12 +145,23 @@ Card(
 Here's a link to [Color system](https://m3.material.io/styles/color/system/how-the-system-works).  
 Here's a link to [Color roles](https://m3.material.io/styles/color/roles).
 
-| Primary              | Secondary              | Tertiary              | Error              | Background ?   | Surface            |
-|----------------------| -----------------------|-----------------------|--------------------|----------------|--------------------|
-| `primary`            | `secondary`            | `tertiary`            | `error`            | `background`   | `surface`          |
-| `onPrimary`          | `onSecondary`          | `onTertiary`          | `onError`          | `onBackground` | `onSurface`        |
-| `primaryContainer`   | `secondaryContainer`   | `tertiaryContainer`   | `errorContainer`   | -              | `surfaceVariant`   |
-| `onPrimaryContainer` | `onSecondaryContainer` | `onTertiaryContainer` | `onErrorContainer` | -              | `onSurfaceVariant` |
+| Primary              | Secondary              | Tertiary              | Error              |
+|----------------------| -----------------------|-----------------------|--------------------|
+| `primary`            | `secondary`            | `tertiary`            | `error`            |
+| `onPrimary`          | `onSecondary`          | `onTertiary`          | `onError`          |
+| `primaryContainer`   | `secondaryContainer`   | `tertiaryContainer`   | `errorContainer`   |
+| `onPrimaryContainer` | `onSecondaryContainer` | `onTertiaryContainer` | `onErrorContainer` |
+
+| Background ?   | Surface            | Outline          | Scrim   | Inverse             |
+|----------------|--------------------|------------------|---------|---------------------|
+| `background`   | `surface`          | `outline`        | `scrim` | `inverseSurface`    |
+| `onBackground` | `onSurface`        | -                | -       | `inverserOnSurface` |
+| -              | `surfaceVariant`   | `outlineVariant` | -       | `inversePrimary`    |
+| -              | `onSurfaceVariant` | -                | -       | -                   |
+| -              | `sufaceDim`        | -                | -       | -                   |
+| -              | `surfaceBright`    | -                | -       | -                   |
+
+`surfaceContainer`-`Lowest`, `Low`, `-`, `High`, `Highest`
 
 
 ## Basic Rules
