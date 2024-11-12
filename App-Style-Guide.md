@@ -10,6 +10,27 @@ This page can be constantly updated, modified and re-discussed along the develop
 ## General Padding and Typography
 
 ### Padding
+| Variable Name          | Default Value | Description/Usage                                       |
+|------------------------|---------------|---------------------------------------------------------|
+| `extraSmall`           | 0.dp          | Not yet used.                                           |
+| `small1`               | 0.dp          | Spacing between SOME (not all) elements of alerts cards <br> In small button (edit alert), space between the icon and the text. |
+| `small2`               | 0.dp          | `Scaffold`'s `LazyColumn` vertically `spacedBy()`. <br> Add spacing to the top of a component on a screen (see `ProfileSection`) <br> In a button, space between the icon and the text. |
+| `small3`               | 0.dp          | `Scaffold`'s `LazyColumn` vertical padding. <br> `Card`'s horizontal padding (and spacing for alert item). |
+| `medium1`              | 0.dp          | Auth screens' padding between welcome text, box, and "Not yet registered". <br> Auth's `Box` horizontal padding. |
+| `medium2`              | 0.dp          | Not yet used.                                           |
+| `medium3`              | 0.dp          | `Scaffold`'s `LazyColumn` horizontal padding.           |
+| `large`                | 0.dp          | Auth screen's `LazyColumn`'s horizontal padding.        |
+| `borderLine`           | 1.dp          | Auth's `Box`'s border <br> `HorizontalDivider` `thickness` <br> If needed, a `Button`'s border  |
+| `buttonHeight`         | 40.dp         | Not yet used, but should be used (?).                   |
+| `buttonRoundedPercent` | 50            | `Button`'s `shape` is `RoundedCornerShape(%)`. <br> Whatever component that needs round ends on left and right. |
+| `cardElevation`        | 4.dp          | `Card`'s `elevation = CardDefaults.cardElevation(...)`. |
+| `cardRounded`          | 12.dp         | `Card`'s `shape` is `RoundedCornerShape(size = ...)`.   |
+| `iconSize`             | 0.dp          | Normal `Icon`'s `Modifier.size(...)`.                   |
+| `iconSizeSmall`        | `iconSize * 2 / 3` | Smaller `Icon`s' size (e.g. alert's cards).        |
+| `profilePictureSize`   | 190.dp        | `GlideImage`'s `Modifier.size(...)`.                    |
+
+
+#### **IMPORTANT: the layout of the scaffold**
 ```kotlin
 Scaffold(
   modifier = Modifier.fillMaxSize().testTag(SCREEN),
@@ -41,25 +62,6 @@ Scaffold(
 }
 ```
 
-```kotlin
-Card(
-  modifier =
-    Modifier.wrapContentSize()
-      .clip(RoundedCornerShape(size = MaterialTheme.dimens.small2))
-      .testTag(AlertListsScreen.NO_ALERTS_CARD),
-  elevation = CardDefaults.cardElevation(MaterialTheme.dimens.small1),
-) {
-  Column(
-    modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small3),
-    horizontalAlignment = Alignment.CenterHorizontally,
-    verticalArrangement =
-      Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
-  ) {
-    ...
-  }
-}
-```
-
 
 ### Typographies
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
@@ -71,9 +73,9 @@ The typographies font size are adapted to the screens' size. However, there are 
 | `titleMedium`     | `TopAppBar` title                                      | `TopAppBar`'s title `Text`                        |
 | `titleSmall`      | "Sections" on screens                                  | "Name" field on `ProfileScreen`, `ProfileSection` |
 | `bodyLarge`       | **Short** and big instructions on screens              | Authentication screens' instruction texts         |
-| `bodyMedium`      | Smaller / long instructions on screens, normal buttons | Profile's description and save button             |
-| `labelLarge`      | `placeholder` in `OutlinedTextField` + `DropDownMenu`s | `OutlinedTextField`s, `DropdownMenu`s, alert's name |
-| `labelMedium`     | `label` in `OutlinedTextField` + `DropDownMenu`s       | `OutlinedTextField`s, `DropdownMenu`s, alert's data & edit button text |
+| `bodyMedium`      | Smaller / long instructions on screens <br> Normal buttons | Profile's description and save button             |
+| `labelLarge`      | `placeholder` in `OutlinedTextField` + `DropDownMenu`s | `OutlinedTextField`s, `DropdownMenu`s <br> Alert's name |
+| `labelMedium`     | `label` in `OutlinedTextField` + `DropDownMenu`s       | `OutlinedTextField`s, `DropdownMenu`s <br> Alert's data & edit button text |
 | `labelSmall`      | `BottomNavigationBar`s texts                           | `NavigationBarItem`'s label's text                |
 
 
@@ -120,6 +122,26 @@ Button(
   shape = RoundedCornerShape(50),
 ) {
   Text(text = text, style = MaterialTheme.typography.bodyMedium)
+}
+```
+
+
+```kotlin
+Card(
+  modifier =
+    Modifier.wrapContentSize()
+      .clip(RoundedCornerShape(size = MaterialTheme.dimens.small2))
+      .testTag(AlertListsScreen.NO_ALERTS_CARD),
+  elevation = CardDefaults.cardElevation(MaterialTheme.dimens.small1),
+) {
+  Column(
+    modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small3),
+    horizontalAlignment = Alignment.CenterHorizontally,
+    verticalArrangement =
+      Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
+  ) {
+    ...
+  }
 }
 ```
 
