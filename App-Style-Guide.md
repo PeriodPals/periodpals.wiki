@@ -25,10 +25,7 @@ Scaffold(
   LazyColumn(
     modifier =
       Modifier.fillMaxSize().padding(paddingValues)
-        .padding(
-          start = MaterialTheme.dimens.medium3,
-          top = MaterialTheme.dimens.small3,
-          end = MaterialTheme.dimens.medium3),
+        .padding(horizontal = MaterialTheme.dimens.medium3, vertical = MaterialTheme.dimens.small3),
     horizontalAlignment = Alignment.CenterHorizontally,
     verticalArrangement = Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
   ) {
@@ -44,16 +41,41 @@ Scaffold(
 }
 ```
 
+```kotlin
+Card(
+  modifier =
+    Modifier.wrapContentSize()
+      .clip(RoundedCornerShape(size = MaterialTheme.dimens.small2))
+      .testTag(AlertListsScreen.NO_ALERTS_CARD),
+  elevation = CardDefaults.cardElevation(MaterialTheme.dimens.small1),
+) {
+  Column(
+    modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small3),
+    horizontalAlignment = Alignment.CenterHorizontally,
+    verticalArrangement =
+      Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
+  ) {
+    ...
+  }
+}
+```
+
+
 ### Typographies
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
-- `headLineMedium` ➡︎ for `Button` (excepted the authentication ones),
-- `titleLarge` ➡︎ for the `AuthenticationWelcomeText`,
-- `titleMedium` ➡︎ for the `TopAppBar` title,
-- `bodyLarge` ➡︎ for the **short** instructions on screens,
-- `bodyMedium` ➡︎ for longer instructions on screens (also used for authentication buttons),
-- `labelLarge` ➡︎ for `placeholder` and `textStyle = MaterialTheme.dimens.labelLarge` in `OutlinedTextField` for example,
-- `labelMedium` ➡︎ for `label` in `OutlinedTextField` for example,
-- `labelSmall` ➡︎ for the `BottomNavigationBar` texts.
+| Text Style        | Usage                                                  | Example                                           |
+|-------------------|--------------------------------------------------------|---------------------------------------------------|
+| `headlineMedium`  | Big `Button`s                                          | `CreateAlertScreen`'s `Button`                    |
+| `headlineSmall`   | `TabRow`'s `Tab` text                                  | `Tab`s in `AlertListsScreen`                      |
+| `titleLarge`      | Extra big textx                                        | `AuthenticationWelcomeText`                       |
+| `titleMedium`     | `TopAppBar` title                                      | `TopAppBar`'s title `Text`                        |
+| `titleSmall`      | "Sections" on screens                                  | "Name" field on `ProfileScreen`, `ProfileSection` |
+| `bodyLarge`       | **Short** and big instructions on screens              | Authentication screens' instruction texts         |
+| `bodyMedium`      | Smaller / long instructions on screens, normal buttons | Profile's description and save button             |
+| `labelLarge`      | `placeholder` in `OutlinedTextField` + `DropDownMenu`s | `OutlinedTextField`s, `DropdownMenu`s, alert's name |
+| `labelMedium`     | `label` in `OutlinedTextField` + `DropDownMenu`s       | `OutlinedTextField`s, `DropdownMenu`s, alert's data & edit button text |
+| `labelSmall`      | `BottomNavigationBar`s texts                           | `NavigationBarItem`'s label's text                |
+
 
 If further typographies will be needed, the above will be updated.
 
