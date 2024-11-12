@@ -7,7 +7,8 @@ The purpose of this page is to
 This page can be constantly updated, modified and re-discussed along the development of the app!
 
 
-## Padding
+## Padding and Typograhy
+### Padding
 | Variable Name          | Default Value | Description/Usage                                       |
 |------------------------|---------------|---------------------------------------------------------|
 | `extraSmall`           | 0.dp          | Not yet used.                                           |
@@ -28,7 +29,7 @@ This page can be constantly updated, modified and re-discussed along the develop
 | `profilePictureSize`   | 190.dp        | `GlideImage`'s `Modifier.size(...)`.                    |
 
 
-## Typographies
+### Typography
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
 | Text Style        | Usage                                                  | Example                                           |
 |-------------------|--------------------------------------------------------|---------------------------------------------------|
@@ -46,8 +47,8 @@ The typographies font size are adapted to the screens' size. However, there are 
 If further typographies will be needed, the above will be updated.
 
 
-## Example templates
-### **IMPORTANT: the layout of the scaffold**
+### Example templates
+#### **IMPORTANT: the layout of the scaffold**
 ```kotlin
 Scaffold(
   modifier = Modifier.fillMaxSize().testTag(SCREEN),
@@ -79,7 +80,7 @@ Scaffold(
 }
 ```
 
-### Other components
+#### Other components
 ```kotlin
 // Outlined Text Fields, example with email
 var isFocused by remember { mutableStateOf(false) }
