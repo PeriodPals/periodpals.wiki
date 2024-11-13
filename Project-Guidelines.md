@@ -129,9 +129,9 @@ The name should be descriptive and concise.
 
 ## Stand-Up Meetings
 Place: **BC rooms**
-* Mondays 10:15 - 10:30
-* Wednesdays 10:15 - 10:30 
-* Fridays 9:15 - 10:00  
+* Mondays 11:15 - 11:30 (Zoom)
+* Wednesdays 11:15 - 10:30 (**In person !!)
+* Fridays 9:15 - 10:00  (**In person !!**)
 
 ## SM and PO Timetable
 | Date            | Milestone / Week / Sprint | Scrum Master | Product Owner |
