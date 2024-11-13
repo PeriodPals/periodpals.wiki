@@ -11,16 +11,16 @@ This page can be constantly updated, modified and re-discussed along the develop
 ### Padding
 | Variable Name          | Default Value          | Description/Usage                                       |
 |------------------------|------------------------|---------------------------------------------------------|
-| `extraSmall`           | 0.dp                   | Not yet used.                                           |
+| `extraSmall`           | 0.dp                   | *Not yet used.*                                         |
 | `small1`               | 0.dp                   | Base spacing value used for scaling other dimensions.   |
 | `small2`               | `small1` * 2           | `Scaffold`'s `LazyColumn` vertically `spacedBy()`. <br> Add spacing to the top of a component on a screen (see `ProfileSection`). <br> In a button, space between the icon and the text. |
 | `small3`               | `small1` * 4           | `Scaffold`'s `LazyColumn` vertical padding. <br> `Card`'s horizontal padding (and spacing for alert item). |
 | `medium1`              | `small1` * 6           | Auth screens' in-between padding. <br> Auth's `Box` horizontal padding. |
-| `medium2`              | `small1` * 8           | Not yet used.                                           |
+| `medium2`              | `small1` * 8           | *Not yet used.*                                         |
 | `medium3`              | `small1` * 10          | `Scaffold`'s `LazyColumn` horizontal padding.           |
 | `large`                | `small1` * 15          | Auth screen's `LazyColumn`'s horizontal padding.        |
 | `borderLine`           | 1.dp                   | Auth's `Box`'s border. <br> `HorizontalDivider` `thickness`. <br> If needed, a `Button`'s border. |
-| `buttonHeight`         | 40.dp                  | Not yet used, but should be used (?).                   |
+| `buttonHeight`         | 40.dp                  | *Not yet used, but should be used (?).*                 |
 | `cardElevation`        | 4.dp                   | `Card`'s `elevation = CardDefaults.cardElevation(...)`. |
 | `cardRoundedSize`      | `small1` * 3           | `Card`'s `shape` is `RoundedCornerShape(size = ...)`.   |
 | `iconSize`             | 0.dp                   | Normal `Icon`'s `Modifier.size(...)`.                   |
