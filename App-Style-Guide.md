@@ -7,8 +7,7 @@ The purpose of this page is to
 This page can be constantly updated, modified and re-discussed along the development of the app!
 
 
-## Padding and Typograhy
-### Padding
+## Padding
 | Variable Name          | Default Value          | Description/Usage                                       |
 |------------------------|------------------------|---------------------------------------------------------|
 | `extraSmall`           | 0.dp                   | *Not yet used.*                                         |
@@ -30,7 +29,7 @@ This page can be constantly updated, modified and re-discussed along the develop
 | `roundedPercent`       | 50                     | Round perfectly the left and right edges `RoundedCornerShape(%)` of a component. |
 
 
-### Typography
+## Typography
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
 | Text Style        | Usage                                                  | Example                                           |
 |-------------------|--------------------------------------------------------|---------------------------------------------------|
@@ -48,8 +47,8 @@ The typographies font size are adapted to the screens' size. However, there are 
 If further typographies will be needed, the above will be updated.
 
 
-### Example templates
-#### **IMPORTANT: the layout of the scaffold**
+## Example templates
+### **IMPORTANT: the layout of the scaffold**
 ```kotlin
   // Screen
   Scaffold(
@@ -86,63 +85,84 @@ If further typographies will be needed, the above will be updated.
   }
 ```
 
-#### Other components
+### Other components
+#### `OutlinedTextField`s
 ```kotlin
-// Outlined Text Fields, example with email
+// Example with message field
 var isFocused by remember { mutableStateOf(false) }
-
 OutlinedTextField(
-  modifier =
-   Modifier.fillMaxWidth().wrapContentHeight().testTag(testTag).onFocusEvent { focusState ->
-      isFocused = focusState.isFocused
-   },
-   value = email,
-   onValueChange = onEmailChange,
-   textStyle = MaterialTheme.typography.labelMedium,
-   label = {
-     Text(
-       text = "Email",
-       style =
-         if (isFocused || email.isNotEmpty()) MaterialTheme.typography.labelSmall
-         else MaterialTheme.typography.labelMedium)
-  })
+    modifier =
+        Modifier.fillMaxWidth()
+            .wrapContentHeight()
+            .testTag(CreateAlertScreen.MESSAGE_FIELD)
+            .onFocusEvent { focusState -> isFocused = focusState.isFocused },
+    value = message,
+    onValueChange = { message = it },
+    textStyle = MaterialTheme.typography.labelLarge,
+    label = {
+      Text(
+          text = MESSAGE_FIELD_LABEL,
+          style =
+              if (isFocused || message.isNotEmpty()) MaterialTheme.typography.labelMedium
+              else MaterialTheme.typography.labelLarge)
+    },
+    placeholder = {
+      Text(text = MESSAGE_FIELD_PLACEHOLDER, style = MaterialTheme.typography.labelLarge)
+    },
+    minLines = 3,
+)
+```
+
+#### `Text`s
+```kotlin
+// General instruction texts, example from auth instruction text
+Text(
+    modifier =
+        Modifier.fillMaxWidth().wrapContentHeight().testTag(SignInScreen.INSTRUCTION_TEXT),
+    text = SIGN_IN_INSTRUCTION,
+    textAlign = TextAlign.Center,
+    style = MaterialTheme.typography.bodyLarge,
+)
 ```
 
 ```kotlin
-// General instruction texts
+// Longer instruction texts, example from create alert
 Text(
-  modifier = Modifier.fillMaxWidth().wrapContentHeight().testTag(testTag),
-  text = ...,
-  textAlign = TextAlign.Center,
-  style = MaterialTheme.typography.bodyLarge)
+    text = INSTRUCTION_TEXT,
+    modifier = Modifier.testTag(CreateAlertScreen.INSTRUCTION_TEXT),
+    textAlign = TextAlign.Center,
+    style = MaterialTheme.typography.bodyMedium,
+)
+
 ```
 
+#### `Button`s
 ```kotlin
 // Buttons
 Button(
-  modifier = Modifier.wrapContentSize().testTag(testTag),
-  onClick = ...,
-  enable = true,
-  shape = RoundedCornerShape(50),
+    modifier = Modifier.wrapContentSize().testTag(testTag),
+    onClick = ...,
+    enable = true,
 ) {
   Text(text = text, style = MaterialTheme.typography.bodyMedium)
 }
 ```
 
+#### `Card`s
 ```kotlin
-Card(
-  modifier =
-    Modifier.wrapContentSize()
-      .clip(RoundedCornerShape(size = MaterialTheme.dimens.small2))
-      .testTag(AlertListsScreen.NO_ALERTS_CARD),
-  elevation = CardDefaults.cardElevation(MaterialTheme.dimens.small1),
-) {
-  Column(
-    modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small3),
-    horizontalAlignment = Alignment.CenterHorizontally,
-    verticalArrangement =
-      Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
+  // Example from alert lists' [NoAlertDialog]
+  Card(
+      modifier = Modifier.wrapContentSize().testTag(AlertListsScreen.NO_ALERTS_CARD),
+      shape = RoundedCornerShape(size = MaterialTheme.dimens.cardRoundedSize),
+      elevation = CardDefaults.cardElevation(defaultElevation = MaterialTheme.dimens.cardElevation),
   ) {
+    Column(
+        modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small2),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement =
+            Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
+    ) {
+
     ...
   }
 }
