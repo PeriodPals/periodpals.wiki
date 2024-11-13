@@ -145,6 +145,6 @@ Place: **BC rooms**
 | 18 Nov - 24 Nov | M3 / W10 / S6             | France       | Alejandra     |
 | 25 Nov - 1 Dec  | M3 / W11 / S7             | Bruno        | Laura         |
 | 2 Dec - 8 Dec   | M3 / W12 / S8             | Harrishan    | Alonso        |
-| 9 Dec - 15 Dec  | M4 / W13 / S9             | Alejandra    | France        |
-| 16 Dec - 22 Dec | M4 / W14 / S10            | Charlie      | Harrishan     |
+| 9 Dec - 15 Dec  | M3 / W13 / S9             | Alejandra    | France        |
+| 16 Dec - 22 Dec | M3 / W14 / S10            | Charlie      | Harrishan     |
 
