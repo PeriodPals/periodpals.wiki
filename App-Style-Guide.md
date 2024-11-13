@@ -21,13 +21,12 @@ This page can be constantly updated, modified and re-discussed along the develop
 | `large`                | 0.dp          | Auth screen's `LazyColumn`'s horizontal padding.        |
 | `borderLine`           | 1.dp          | Auth's `Box`'s border <br> `HorizontalDivider` `thickness` <br> If needed, a `Button`'s border  |
 | `buttonHeight`         | 40.dp         | Not yet used, but should be used (?).                   |
-| `buttonRoundedPercent` | 50            | `Button`'s `shape` is `RoundedCornerShape(%)`. <br> Whatever component that needs round ends on left and right. |
 | `cardElevation`        | 4.dp          | `Card`'s `elevation = CardDefaults.cardElevation(...)`. |
 | `cardRounded`          | 12.dp         | `Card`'s `shape` is `RoundedCornerShape(size = ...)`.   |
 | `iconSize`             | 0.dp          | Normal `Icon`'s `Modifier.size(...)`.                   |
 | `iconSizeSmall`        | `iconSize * 2 / 3` | Smaller `Icon`s' size (e.g. alert's cards).        |
 | `profilePictureSize`   | 190.dp        | `GlideImage`'s `Modifier.size(...)`.                    |
-
+| `roundedPercent`       | 50            | Round perfectly the left and right edges `RoundedCornerShape(%)` of a component. |
 
 ### Typography
 The typographies font size are adapted to the screens' size. However, there are only a few ones that have been set from the `Typography`:
