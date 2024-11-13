@@ -50,39 +50,39 @@ If further typographies will be needed, the above will be updated.
 ## Example templates
 ### **IMPORTANT: the layout of the scaffold**
 ```kotlin
-  // Screen
-  Scaffold(
-      modifier = Modifier.fillMaxSize().testTag(CreateAlertScreen.SCREEN),
-      topBar = { TopAppBar(title = SCREEN_TITLE) },
-      bottomBar = {
-        BottomNavigationMenu(
-            onTabSelect = { route -> navigationActions.navigateTo(route) },
-            tabList = LIST_TOP_LEVEL_DESTINATION,
-            selectedItem = navigationActions.currentRoute(),
-        )
-      },
-  ) { paddingValues ->
-    Column(
-        modifier =
-            Modifier.fillMaxSize()
-                .padding(paddingValues)
-                .padding(
-                    horizontal = MaterialTheme.dimens.medium3,
-                    vertical = MaterialTheme.dimens.small3,
-                )
-                .verticalScroll(rememberScrollState()),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement =
-            Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
-    ) {
-      // Components on the screen should have no padding.
-      // However, e.g. profile section, if you need more padding, it should be as follow
-      Text(
-        text = ...,
-        modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1,
+// Screen
+Scaffold(
+    modifier = Modifier.fillMaxSize().testTag(CreateAlertScreen.SCREEN),
+    topBar = { TopAppBar(title = SCREEN_TITLE) },
+    bottomBar = {
+      BottomNavigationMenu(
+          onTabSelect = { route -> navigationActions.navigateTo(route) },
+          tabList = LIST_TOP_LEVEL_DESTINATION,
+          selectedItem = navigationActions.currentRoute(),
       )
-    }
+    },
+) { paddingValues ->
+  Column(
+      modifier =
+          Modifier.fillMaxSize()
+              .padding(paddingValues)
+              .padding(
+                  horizontal = MaterialTheme.dimens.medium3,
+                  vertical = MaterialTheme.dimens.small3,
+              )
+              .verticalScroll(rememberScrollState()),
+      horizontalAlignment = Alignment.CenterHorizontally,
+      verticalArrangement =
+          Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
+  ) {
+    // Components on the screen should have no padding.
+    // However, e.g. profile section, if you need more padding, it should be as follow
+    Text(
+      text = ...,
+      modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1,
+    )
   }
+}
 ```
 
 ### Other components
@@ -150,20 +150,19 @@ Button(
 
 #### `Card`s
 ```kotlin
-  // Example from alert lists' [NoAlertDialog]
-  Card(
-      modifier = Modifier.wrapContentSize().testTag(AlertListsScreen.NO_ALERTS_CARD),
-      shape = RoundedCornerShape(size = MaterialTheme.dimens.cardRoundedSize),
-      elevation = CardDefaults.cardElevation(defaultElevation = MaterialTheme.dimens.cardElevation),
+// Example from alert lists' [NoAlertDialog]
+Card(
+    modifier = Modifier.wrapContentSize().testTag(AlertListsScreen.NO_ALERTS_CARD),
+    shape = RoundedCornerShape(size = MaterialTheme.dimens.cardRoundedSize),
+    elevation = CardDefaults.cardElevation(defaultElevation = MaterialTheme.dimens.cardElevation),
+) {
+  Column(
+      modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small2),
+      horizontalAlignment = Alignment.CenterHorizontally,
+      verticalArrangement =
+          Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
   ) {
-    Column(
-        modifier = Modifier.wrapContentSize().padding(MaterialTheme.dimens.small2),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement =
-            Arrangement.spacedBy(MaterialTheme.dimens.small2, Alignment.CenterVertically),
-    ) {
-
-    ...
+   ...
   }
 }
 ```
