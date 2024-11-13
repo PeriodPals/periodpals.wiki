@@ -19,15 +19,15 @@ This page can be constantly updated, modified and re-discussed along the develop
 | `medium2`              | `small1` * 8           | Not yet used.                                           |
 | `medium3`              | `small1` * 10          | `Scaffold`'s `LazyColumn` horizontal padding.           |
 | `large`                | `small1` * 15          | Auth screen's `LazyColumn`'s horizontal padding.        |
-| `borderLine`           | 1.dp                 | Auth's `Box`'s border. <br> `HorizontalDivider` `thickness`. <br> If needed, a `Button`'s border. |
-| `buttonHeight`         | 40.dp                | Not yet used, but should be used (?).                   |
-| `cardElevation`        | 4.dp                 | `Card`'s `elevation = CardDefaults.cardElevation(...)`. |
+| `borderLine`           | 1.dp                   | Auth's `Box`'s border. <br> `HorizontalDivider` `thickness`. <br> If needed, a `Button`'s border. |
+| `buttonHeight`         | 40.dp                  | Not yet used, but should be used (?).                   |
+| `cardElevation`        | 4.dp                   | `Card`'s `elevation = CardDefaults.cardElevation(...)`. |
 | `cardRoundedSize`      | `small1` * 3           | `Card`'s `shape` is `RoundedCornerShape(size = ...)`.   |
-| `iconSize`             | 0.dp                 | Normal `Icon`'s `Modifier.size(...)`.                   |
+| `iconSize`             | 0.dp                   | Normal `Icon`'s `Modifier.size(...)`.                   |
 | `iconSizeSmall`        | `iconSize` * 2 / 3     | Smaller `Icon`s' size (e.g., alert's cards).            |
 | `iconButtonSize`       | `iconSize` * 2         | The size of the button around an icon (for `IconButton`).|
 | `profilePictureSize`   | `small1` * 50          | `GlideImage`'s `Modifier.size(...)`.                    |
-| `roundedPercent`       | 50                   | Round perfectly the left and right edges `RoundedCornerShape(%)` of a component. |
+| `roundedPercent`       | 50                     | Round perfectly the left and right edges `RoundedCornerShape(%)` of a component. |
 
 
 ### Typography
