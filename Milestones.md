@@ -37,4 +37,7 @@ Our individual retrospectives links:
 
 
 ## Milestone 2
-Blabla
+- Our Figma version [M2](https://www.figma.com/design/r6jgyWnwTQ6e5X1eLpeHwN/PeriodsPals?version-id=2150968718179362483&node-id=0-1&node-type=canvas&t=6MPOM8EEQDqW3DOr-0).
+- Our M2 APK [here]().
+- Our architecture diagram on [Excalidraw](https://excalidraw.com/#json=lnlBs2IsbkRrnxmz0vlL1,VML2k7MzPW-Jo9j7Nq6rmQ).
+- Our Sonarcloud [here]().
