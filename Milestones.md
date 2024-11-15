@@ -39,7 +39,7 @@ Our individual retrospectives links:
 ## Milestone 2
 - Our Figma version [M2](https://www.figma.com/design/r6jgyWnwTQ6e5X1eLpeHwN/PeriodsPals?version-id=2150968718179362483&node-id=0-1&node-type=canvas&t=6MPOM8EEQDqW3DOr-0).
 - Our M2 APK [here](https://github.com/PeriodPals/periodpals/actions/runs/11852366932).
-- Our architecture diagram on [Excalidraw](https://excalidraw.com/#json=lnlBs2IsbkRrnxmz0vlL1,VML2k7MzPW-Jo9j7Nq6rmQ).
+- Our architecture diagram on [Excalidraw](https://excalidraw.com/#json=lpiSA-NXfQYNCk5Y5rum6,v7SoA4bWxsxzDLVKpPXyNg).
 
 ### Our architecture diagram
 To be added picture.
