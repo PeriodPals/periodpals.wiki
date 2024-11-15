@@ -41,5 +41,6 @@ Our individual retrospectives links:
 - Our M2 APK [here](https://github.com/PeriodPals/periodpals/actions/runs/11852366932).
 - Our architecture diagram on [Excalidraw](https://excalidraw.com/#json=lpiSA-NXfQYNCk5Y5rum6,v7SoA4bWxsxzDLVKpPXyNg).
 
+
 ### Our architecture diagram
-To be added picture.
+![image](https://github.com/user-attachments/assets/11875bee-e6b3-4c1a-9a00-2b219e590d94)
