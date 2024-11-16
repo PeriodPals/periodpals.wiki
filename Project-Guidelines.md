@@ -45,25 +45,25 @@ Make sure Code Reviews follow this structure :
 Below is the template for task descriptions. For subtasks, see below.
 
 ```markdown
-### Description:
+### Description
 Provide a brief overview of the task, its purpose, and how it fits within the current sprint or project goal. Include any necessary context for the team.
 
-### Done:
+### Done
 Specific, measurable criteria to confirm the task is complete.
 - **Functional Requirements:** Detail what must be completed, such as behaviors, outputs, or UI elements.
 - **Quality Standards:** Ensure consistency with baseline standards: code quality, performance benchmarks, error handling.
 - **Testing Requirements:** Specify required tests (e.g., unit, integration) and any code coverage targets if applicable.
 
-### Preconditions:
+### Preconditions
 Optional: Add any dependencies or prerequisites required before starting, like related tasks, resources, or tools, as necessary.
 
-### Steps to Completion:
+### Steps to Completion
 Break down the task into actionable steps. Make sure those steps are separable so that you can easily create subtasks/subissues from these:
 - [ ] ...
 - [ ] ...
 - [ ] ...
 
-### Points to Consider / Known Risks:
+### Points to Consider / Known Risks
 Optional: List any potential risks, technical constraints, or dependencies. Mention limitations or assumptions, such as “Requires access to external API” or “Limited by current design framework,” if applicable.
 ```
 
