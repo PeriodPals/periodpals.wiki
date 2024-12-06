@@ -79,7 +79,7 @@ Scaffold(
     // However, e.g. profile section, if you need more padding, it should be as follow
     Text(
       text = ...,
-      modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1,
+      modifier = Modifier.padding(vertical = MaterialTheme.dimens.small1),
     )
   }
 }
