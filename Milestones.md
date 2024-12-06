@@ -3,7 +3,6 @@
 ### Links
 * SwEnt Project [README](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?gid=1885834779#gid=1885834779)  
 * ScrumBoard [here](https://github.com/orgs/PeriodPals/projects/4)  
-* Stand-up Meetings minutes [here](https://docs.google.com/spreadsheets/d/1ryZ54y1u627vp-O4bDl9NmQyQ_2KB46hSIKxkmJLXak/edit?gid=1885834779#gid=1885834779)  
 * Our Google Drive [here](https://drive.google.com/drive/u/1/folders/0ANaBba2XHSjEUk9PVA)  
 * Our Figma [here](https://www.figma.com/team_invite/redeem/MnyBeEvw4fKH4aV5aVBpPb)
 
