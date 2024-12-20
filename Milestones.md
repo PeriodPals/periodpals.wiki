@@ -48,6 +48,7 @@ Our individual retrospectives links:
 ## Milestone 3
 
 - Our Figma version [M3](https://www.figma.com/design/r6jgyWnwTQ6e5X1eLpeHwN/PeriodsPals?version-id=2164086944679785254&node-id=0-1&p=f&t=Pcjd8f70KizifBah-0).
+- Our M2 APK [here](https://github.com/PeriodPals/periodpals/actions/runs/12427408421).
 - Our architecture diagram [here](https://excalidraw.com/#json=EAI0yVBeWqew1yWS_JNxw,HJAwcPTXWBrfAzoX89noNA).  
 ![arch_diagram](https://github.com/user-attachments/assets/0e911796-e385-4d61-9f3f-1321ac1870a8)
 
